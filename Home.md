@@ -1,1 +1,1 @@
-[Is AMP fast?](comparison)
+[Is AMP fast?](AMP-Performance)
