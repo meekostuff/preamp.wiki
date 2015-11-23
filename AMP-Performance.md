@@ -37,6 +37,18 @@ The only anticipated scenario where AMP pages might approach the page-usable-tim
 
 Comparison of a [clone](http://playground.meekostuff.net/amp/amp.bbc.com/) of a [AMPed BBC news article](http://www.bbc.com/news/amp/34857015) and a [modified version](http://playground.meekostuff.net/amp/static.bbc.com/) which uses only HTML. 
 
+From: Dulles, VA - Nexus 5 - Chrome - 3G
+
+Using AMP:
+- [Run2](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
+- [Run3](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
+
+Using Static HTML:
+- [Run1](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 1.5s
+- [Run2](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 2.0s
+- [Run3](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 1.5s
+
+
 From: Dulles, VA - iPhone 6 iOS 9 - 3G
 
 Using AMP:
