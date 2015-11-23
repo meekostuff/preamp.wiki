@@ -2,6 +2,16 @@
 
 Comparison of page loading performance on mobile for AMP pages and equivalent static HTML pages.
 
+## Context
+
+> Predictable performance is a key design goal for AMP HTML. Primarily we are aiming at reducing the time until the content of a page can be consumed / used by the user. In concrete terms this means that:
+>
+> - HTTP requests necessary to render and fully layout the document should be minimized.
+> - Resources such as images or ads should only be downloaded if they are likely to be seen by the user.
+> - Browsers should be able to calculate the space needed by every resource on the page without fetching that resource.
+>
+> <cite>[AMP-HTML Performance](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-format.md#performance)</cite>
+
 ## Methodology
 
 For each AMP page: 
