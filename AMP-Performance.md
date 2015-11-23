@@ -4,7 +4,8 @@ Comparison of page loading performance on mobile for AMP pages and equivalent st
 
 ## Methodology
 
-For each AMP page
+For each AMP page: 
+
 1. Clone the page to a test server. This is the AMP test page.
 2. Copy the clone and modify the copy to remove all scripts, and replace all AMP markup with valid HTML.
     For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.
