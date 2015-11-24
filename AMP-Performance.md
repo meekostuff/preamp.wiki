@@ -47,8 +47,9 @@ There are a few scenarios to consider.
 6. **AMP-scripts unavailable or fail or browser not supported; non-landing-page:**  
     Same as #5
 
-This investigation is mostly concerned with scenario #3, 
+This investigation is mostly concerned with scenario #3 
 because there are already options for making non-landing-pages fast on modern browsers when scripting is available. 
+(Even lazy-loading of images is trivial if using AJAX with History state management.) 
 
 
 ## Methodology
@@ -141,9 +142,12 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-ampproject-iphone6-safari-3g-run1], [3.0s][am
 
 **Disclaimer:** *You should question these results. Visit the test-pages and get a gut-feel for their performance. (Don't forget to clear the browser cache before switching pages.) Do your own performance evaluations with WebPageTest and other tools. Question the methodology. Be skeptical of the conclusions.*
 
-Although the results vary depending on browser and connection speed and also exhibit random variation probably due to server load and network load, in general they confirm the expectation that AMP-HTML on the landing-page will typically be slower to reach usability than the equivalent static-HTML. 
+Although the results vary depending on browser - and, anecdotally, connection speed - and also exhibit random variation probably due to server load and network load, in general they confirm the expectation that AMP-HTML on the landing-page will typically be slower to reach usability than the equivalent static-HTML. 
 
-One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) where this might not always be the case is on browsers (like Safari) where text that is styled with external fonts is not rendered with a fallback font while waiting for the font-download to complete. Image downloading (which is very limited under AMP-HTML) could interfere with font-downloading. <small>What is a bit surprising is that the text-rendering on Safari [does not always occur immediately after the fonts have downloaded](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full).</small>
+One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) where this might not always be the case is on browsers (like Safari) where text that is styled with external fonts is not rendered with a fallback font while waiting for the font-download to complete. On static-HTML pages image-downloading could be in contention with font-downloading. <small>What is a bit surprising is that the text-rendering on Safari [does not always occur immediately after the fonts have downloaded](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full).</small>
+
+One advantage of static-HTML pages - at least the pages tested here - is that after the initial burst of network activity all the images are downloaded. The AMP engine (currently) will download all the images anyway, just spaced out. AMP's behavior is (probably) sub-optimal for mobile power-consumption. 
+
 
 
 ## Conclusion
