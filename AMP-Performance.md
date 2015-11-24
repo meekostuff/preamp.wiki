@@ -89,7 +89,7 @@ Comparison of a [clone](http://playground.meekostuff.net/amp/amp.bbc.com/) of a 
 
                       | Using AMP | Using Static HTML
 ----------------------|-----------|------------------------------
-Nexus 5 - Chrome - 3G | [3.5s][amp-bbc-nexus5-chrome-3g-run2], [3.5s][amp-bbc-nexus5-chrome-3g-run3] | [1.5s][bbc-nexus5-chrome-3g-run1], [2.0s][bbc-nexus5-chrome-3g-run2], [1.5s][bbc-nexus5-chrome-3g-run3]
+Nexus 5 - Chrome - 3G | [3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) [amp-bbc-nexus5-chrome-3g-run2], [3.5s][amp-bbc-nexus5-chrome-3g-run3] | [1.5s][bbc-nexus5-chrome-3g-run1], [2.0s][bbc-nexus5-chrome-3g-run2], [1.5s][bbc-nexus5-chrome-3g-run3]
 iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-iphone6-safari-3g-run3], [3.5s][amp-bbc-iphone6-safari-3g-run5] | [2.0s][bbc-iphone6-safari-3g-run1], [1.5s][bbc-iphone6-safari-3g-run2], [2.0s][bbc-iphone6-safari-3g-run3]
 
 
