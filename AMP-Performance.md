@@ -134,11 +134,11 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-ampproject-iphone6-safari-3g-run1], [3.0s][am
 [ampproject-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
 [ampproject-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
 
-### TODO: test more browsers, devices, connection-types
+**TODO:** test more browsers, devices, connection-types
 
 ## Discussion
 
-<small>
+ <small>
 **Disclaimer:** You should question these results. Visit the test-pages and get a gut-feel for their performance. (Don't forget to clear the browser cache before switching pages.) Do your own performance evaluations with WebPageTest and other tools. Question the methodology. Be skeptical of the conclusions.
 </small>
 
