@@ -87,37 +87,26 @@ Tests were run from "Dulles, VA" with a *regular* 3G connection using "Chrome on
 
 Comparison of a [clone](http://playground.meekostuff.net/amp/amp.bbc.com/) of a [AMPed BBC news article](http://www.bbc.com/news/amp/34857015) and a [modified version](http://playground.meekostuff.net/amp/static.bbc.com/) which uses only HTML. 
 
-<table>
-<thead><tr><th></th><th>Using AMP</th><th>Using Static HTML</th></tr></thead>
-<tbody>
-<tr>
-<th>Nexus 5 - Chrome - 3G</th>
-<td>
-[ 3.5s ](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
-</td>
-<td>
-[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
-[2.0s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
-</td>
-</tr>
+                      | Using AMP | Using Static HTML
+----------------------|-----------|------------------------------
+Nexus 5 - Chrome - 3G | [3.5s][amp-bbc-nexus5-chrome-3g-run2], [3.5s][amp-bbc-nexus5-chrome-3g-run3] | [1.5s][bbc-nexus5-chrome-3g-run1], [2.0s][bbc-nexus5-chrome-3g-run2], [1.5s][bbc-nexus5-chrome-3g-run3]
+iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-iphone6-safari-3g-run3], [3.5s][amp-bbc-iphone6-safari-3g-run5] | [2.0s][bbc-iphone6-safari-3g-run1], [1.5s][bbc-iphone6-safari-3g-run2], [2.0s][bbc-iphone6-safari-3g-run3]
 
-<tr>
-<th>iPhone 6 iOS 9 - 3G</th>
-<td>
-[3.0s](http://www.webpagetest.org/video/compare.php?tests=151122_5P_TFY-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A3-c%3A0&thumbSize=200&ival=500&end=full), 
-[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full)
-</td>
-<td>
-[2.0s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
-[1.5s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[2.0s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
-</td>
-</tr>
-</tbody>
-</table>
+
+[amp-bbc-nexus5-chrome-3g-run2][http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full] 
+[amp-bbc-nexus5-chrome-3g-run3][http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full]
+
+[bbc-nexus5-chrome-3g-run1][http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full] 
+[bbc-nexus5-chrome-3g-run2][http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full] 
+[bbc-nexus5-chrome-3g-run3][http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full] 
+
+[amp-bbc-iphone6-safari-3g-run2][http://www.webpagetest.org/video/compare.php?tests=151122_5P_TFY-r%3A2-c%3A0&thumbSize=200&ival=500&end=full] 
+[amp-bbc-iphone6-safari-3g-run3][http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A3-c%3A0&thumbSize=200&ival=500&end=full] 
+[amp-bbc-iphone6-safari-3g-run5][http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full]
+
+[bbc-iphone6-safari-3g-run1][http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A1-c%3A0&thumbSize=200&ival=500&end=full] 
+[bbc-iphone6-safari-3g-run2][http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full] 
+[bbc-iphone6-safari-3g-run3][http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A3-c%3A0&thumbSize=200&ival=500&end=full] 
 
 ## The AMP promo page
 
