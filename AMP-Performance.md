@@ -102,7 +102,7 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-i
 
 [amp-bbc-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151122_5P_TFY-r%3A2-c%3A0&thumbSize=200&ival=500&end=full
 [amp-bbc-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
-[amp-bbc-iphone6-safari-3g-run5] http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full
+[amp-bbc-iphone6-safari-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full
 
 [bbc-iphone6-safari-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A1-c%3A0&thumbSize=200&ival=500&end=full
 [bbc-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full
