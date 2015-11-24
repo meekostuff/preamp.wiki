@@ -24,21 +24,21 @@ There are a few scenarios to consider.
 
 1. **Scripting disabled; landing page:**  
     AMP pages will not download images or videos, so you would expect them to be faster, 
-    all-the-more because images aren't competing with stylesheets and fonts for bandwidth.
+    all-the-more because images aren't competing with stylesheets and fonts for bandwidth.  
     AMP-pages should also consume less memory.
 
 2. **Scripting disabled; non-landing page:**  
     Same as #1, except that stylesheets and fonts will (typically) already be in cache, 
-    so both options will seem reasonably fast.
+    so both options will seem reasonably fast.  
     <small>If the browser prerenders the page then both will seem instant. </small>
 
 3. **AMP-scripts install successfully; landing-page:**  
-    AMP-pages will be hidden until AMP-scripts load, execute, conditionally wait on fonts, and perform relayout. 
-    Static-HTML-pages will be downloading images in parallel with stylesheets and fonts. 
+    AMP-pages will be hidden until AMP-scripts load, execute, conditionally wait on fonts, and perform relayout.  
+    Static-HTML-pages will be downloading images in parallel with stylesheets and fonts.  
     A performance comparison will probably depend on font-fallback behavior and how much bandwidth is required for images. 
 
 4. **AMP-scripts install successfully; non-landing-page:**  
-    Because stylesheets and fonts (and scripts) are already in cache, both options will seem reasonably fast. 
+    Because stylesheets and fonts (and scripts) are already in cache, both options will seem reasonably fast.  
     Static-HTML-pages will download images up-front. 
 
 5. **AMP-scripts unavailable or fail or browser not supported; landing-page:**  
