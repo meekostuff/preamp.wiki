@@ -148,9 +148,12 @@ One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tes
 
 One advantage of static-HTML pages - at least the pages tested here - is that after the initial burst of network activity all the images are downloaded. This guarantees they will be displayed immediately the page is scrolled to their position. The AMP engine (currently) will download all the images anyway, just spaced out. AMP's behavior is (probably) also sub-optimal for mobile power-consumption. ( There must come a point, however, where the required download weight of images on a page means some sort of lazy-loading is desirable. Essential even. )
 
-One potential advantage (not illustrated in these test pages) is that the page author could "embed" a very large, high-resolution image file, like so
+One potential advantage (not illustrated in these test pages) is that the page author could "embed" a very large, high-resolution image file, like so 
+
     <amp-img src="very-large-image.jpg"></amp-img>
-and the AMP-engine could rewrite the URL so the image is served from a different server at optimized size, such as
+
+and the AMP-engine could rewrite the URL so the image is served from a different server at optimized size, such as 
+
     <amp-img src="very-large-image.jpg">
         <img src="https://image-server.com/customer-code-here/very-large-image-resized-to-400x300.png" />
     </amp-img>
