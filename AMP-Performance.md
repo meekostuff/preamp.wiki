@@ -119,7 +119,7 @@ Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/
                       | Using AMP | Using Static HTML
 ----------------------|-----------|------------------------------
 Nexus 5 - Chrome - 3G | [3.5s][amp-ampproject-nexus5-chrome-3g-run2], [4.5s][amp-ampproject-nexus5-chrome-3g-run3] | [3.5s][ampproject-nexus5-chrome-3g-run1], [2.5s][ampproject-nexus5-chrome-3g-run2], [2.0s][ampproject-nexus5-chrome-3g-run3]
-iPhone 6 iOS 9 - 3G   | [3.0s][amp-ampproject-iphone6-safari-3g-run1], [3.0s][amp-ampproject-iphone6-safari-3g-run2], [3.5s][amp-ampproject-iphone6-safari-3g-run3] | [2.0s][ampproject-iphone6-safari-3g-run1], [1.5s][ampproject-iphone6-safari-3g-run2], [2.0s][ampproject-iphone6-safari-3g-run3]
+iPhone 6 iOS 9 - 3G   | [4.5s][amp-ampproject-iphone6-safari-3g-run1], [4.0s][amp-ampproject-iphone6-safari-3g-run2], [4.0s][amp-ampproject-iphone6-safari-3g-run3] | [4.5s][ampproject-iphone6-safari-3g-run1], [3.5s][ampproject-iphone6-safari-3g-run2], [4.5s][ampproject-iphone6-safari-3g-run3]
 
 [amp-ampproject-nexus5-chrome-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
 [amp-ampproject-nexus5-chrome-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full 
@@ -146,9 +146,16 @@ Although the results vary depending on browser - and, anecdotally, connection sp
 
 One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) where this might not always be the case is on browsers (like Safari) where text that is styled with external fonts is not rendered with a fallback font while waiting for the font-download to complete. On static-HTML pages image-downloading could be in contention with font-downloading. <small>What is a bit surprising is that the text-rendering on Safari [does not always occur immediately after the fonts have downloaded](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full).</small>
 
-One advantage of static-HTML pages - at least the pages tested here - is that after the initial burst of network activity all the images are downloaded. The AMP engine (currently) will download all the images anyway, just spaced out. AMP's behavior is (probably) sub-optimal for mobile power-consumption. 
+One advantage of static-HTML pages - at least the pages tested here - is that after the initial burst of network activity all the images are downloaded. This guarantees they will be displayed immediately the page is scrolled to their position. The AMP engine (currently) will download all the images anyway, just spaced out. AMP's behavior is (probably) also sub-optimal for mobile power-consumption. ( There must come a point, however, where the required download weight of images on a page means some sort of lazy-loading is desirable. Essential even. )
 
+One potential advantage (not illustrated in these test pages) is that the page author could "embed" a very large, high-resolution image file, like so
+    <amp-img src="very-large-image.jpg"></amp-img>
+and the AMP-engine could rewrite the URL so the image is served from a different server at optimized size, such as
+    <amp-img src="very-large-image.jpg">
+        <img src="https://image-server.com/customer-code-here/very-large-image-resized-to-400x300.png" />
+    </amp-img>
 
+The most surprising result is that browsers don't seem to prioritize resource loading. 
 
 ## Conclusion
 
