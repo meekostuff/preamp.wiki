@@ -108,7 +108,7 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-i
 [bbc-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full
 [bbc-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
 
-## The AMP promo page
+### The AMP promo page
 
 Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/) of [AMP's promo page](https://www.ampproject.org/) and a [modified version](http://playground.meekostuff.net/amp/static.ampproject.org/) which uses only HTML. 
 
