@@ -138,11 +138,10 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-ampproject-iphone6-safari-3g-run1], [3.0s][am
 
 ## Discussion
 
- <small>
-**Disclaimer:** You should question these results. Visit the test-pages and get a gut-feel for their performance. (Don't forget to clear the browser cache before switching pages.) Do your own performance evaluations with WebPageTest and other tools. Question the methodology. Be skeptical of the conclusions.
-</small>
+**Disclaimer:** *You should question these results. Visit the test-pages and get a gut-feel for their performance. (Don't forget to clear the browser cache before switching pages.) Do your own performance evaluations with WebPageTest and other tools. Question the methodology. Be skeptical of the conclusions.*
 
-Results vary depending on browser and connection speed, also random variation probably due to server load and network load.
+Results vary depending on browser and connection speed, also random variation probably due to server load and network load. 
+
 Conclusions will also depend on whether you are focusing on content being visible or page being full loaded. 
 
 
