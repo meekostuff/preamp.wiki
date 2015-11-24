@@ -88,18 +88,18 @@ Tests were run from "Dulles, VA" with a *regular* 3G connection using "Chrome on
 Comparison of a [clone](http://playground.meekostuff.net/amp/amp.bbc.com/) of a [AMPed BBC news article](http://www.bbc.com/news/amp/34857015) and a [modified version](http://playground.meekostuff.net/amp/static.bbc.com/) which uses only HTML. 
 
 <table>
-<thead><th>Using AMP</th><th>Using Static HTML</th></thead>
+<thead><tr><th></th><th>Using AMP</th><th>Using Static HTML</th></tr></thead>
 <tbody>
 <tr>
 <th>Nexus 5 - Chrome - 3G</th>
 <td>
-[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+ [3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+ [3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
 </td>
 <td>
-[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
-[2.0s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
-[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+ [1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
+ [2.0s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+ [1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
 </td>
 </tr>
 
