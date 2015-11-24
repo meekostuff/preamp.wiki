@@ -112,29 +112,25 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-i
 
 Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/) of [AMP's promo page](https://www.ampproject.org/) and a [modified version](http://playground.meekostuff.net/amp/static.ampproject.org/) which uses only HTML. 
 
-From: Dulles, VA - Nexus 5 - Chrome - 3G
+                      | Using AMP | Using Static HTML
+----------------------|-----------|------------------------------
+Nexus 5 - Chrome - 3G | [3.5s][amp-ampproject-nexus5-chrome-3g-run2], [4.5s][amp-ampproject-nexus5-chrome-3g-run3] | [3.5s][ampproject-nexus5-chrome-3g-run1], [2.5s][ampproject-nexus5-chrome-3g-run2], [2.0s][ampproject-nexus5-chrome-3g-run3]
+iPhone 6 iOS 9 - 3G   | [3.0s][amp-ampproject-iphone6-safari-3g-run1], [3.0s][amp-ampproject-iphone6-safari-3g-run2], [3.5s][amp-ampproject-iphone6-safari-3g-run3] | [2.0s][ampproject-iphone6-safari-3g-run1], [1.5s][ampproject-iphone6-safari-3g-run2], [2.0s][ampproject-iphone6-safari-3g-run3]
 
-Using AMP:
-- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
-- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+[amp-ampproject-nexus5-chrome-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
+[amp-ampproject-nexus5-chrome-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full 
 
-Using Static HTML:
-- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
-- [2.5s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
-- [2.0s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+[ampproject-nexus5-chrome-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A1-c%3A0&thumbSize=200&ival=500&end=full 
+[ampproject-nexus5-chrome-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
+[ampproject-nexus5-chrome-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
 
-From: Dulles, VA - iPhone 6 iOS 9 - 3G
+[amp-ampproject-iphone6-safari-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full 
+[amp-ampproject-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
+[amp-ampproject-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full 
 
-Using AMP:
-
-- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
-- [4.0s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
-- [4.0s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
-Using Static HTML:
-
-- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
-- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
-- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full)
+[ampproject-iphone6-safari-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full 
+[ampproject-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
+[ampproject-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
 
 ## Discussion
 
