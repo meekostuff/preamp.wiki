@@ -81,38 +81,43 @@ The only anticipated scenario where AMP pages might approach the page-usable-tim
 
 ## Results
 
+Tests were run from "Dulles, VA" with a *regular* 3G connection using "Chrome on Nexus 5", and "Safari iOS9 on iPhone 6".
+
 ### A news article
 
 Comparison of a [clone](http://playground.meekostuff.net/amp/amp.bbc.com/) of a [AMPed BBC news article](http://www.bbc.com/news/amp/34857015) and a [modified version](http://playground.meekostuff.net/amp/static.bbc.com/) which uses only HTML. 
 
-From: Dulles, VA - Nexus 5 - Chrome - 3G
+<table>
+<thead><th>Using AMP</th><th>Using Static HTML</th></thead>
+<tbody>
+<tr>
+<th>Nexus 5 - Chrome - 3G</th>
+<td>
+[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+</td>
+<td>
+[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
+[2.0s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+[1.5s](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+</td>
+</tr>
 
-Using AMP:
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151123_4J_CYB-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-
-Using Static HTML:
-- [Run1](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 1.5s
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 2.0s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151123_Y9_D48-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 1.5s
-
-
-From: Dulles, VA - iPhone 6 iOS 9 - 3G
-
-Using AMP:
-
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151122_5P_TFY-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 3.0s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-- [Run5](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full)
-3.5s
-
-
-Using Static HTML:
-
-- [Run1](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 2.0s
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 1.5s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 2.0s
-
+<tr>
+<th>iPhone 6 iOS 9 - 3G</th>
+<td>
+[3.0s](http://www.webpagetest.org/video/compare.php?tests=151122_5P_TFY-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A3-c%3A0&thumbSize=200&ival=500&end=full), 
+[3.5s](http://www.webpagetest.org/video/compare.php?tests=151123_EN_4C6-r%3A5-c%3A0&thumbSize=200&ival=500&end=full)
+</td>
+<td>
+[2.0s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
+[1.5s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A2-c%3A0&thumbSize=200&ival=500&end=full), 
+[2.0s](http://www.webpagetest.org/video/compare.php?tests=151120_SH_13QZ-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
+</td>
+</tr>
+</tbody>
+</table>
 
 ## The AMP promo page
 
@@ -121,29 +126,30 @@ Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/
 From: Dulles, VA - Nexus 5 - Chrome - 3G
 
 Using AMP:
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 4.5s
+- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
+- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
 
 Using Static HTML:
-- [Run1](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 2.5s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 2.0s
+- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
+- [2.5s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
+- [2.0s](http://www.webpagetest.org/video/compare.php?tests=151119_KE_54X-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
 
 From: Dulles, VA - iPhone 6 iOS 9 - 3G
 
 Using AMP:
 
-- [Run1](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 4.5s
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 4.0s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 4.0s
-
+- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
+- [4.0s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
+- [4.0s](http://www.webpagetest.org/video/compare.php?tests=151120_08_13TV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 
 Using Static HTML:
 
-- [Run1](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 4.5s
-- [Run2](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 3.5s
-- [Run3](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full) 4.5s
+- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) 
+- [3.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full) 
+- [4.5s](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full)
 
 ## Discussion
+
+<small>Naturally you should question these results. Visit the test-pages and get a gut-feel for their performance. (Don't forget to clear the browser cache before switching pages.) Do your own performance evaluations with WebPageTest and other tools. Question the methodology. Be skeptical of the conclusions.</small>
 
 Results vary depending on browser and connection speed, also random variation probably due to server load and network load.
 Conclusions will also depend on whether you are focusing on content being visible or page being full loaded. 
