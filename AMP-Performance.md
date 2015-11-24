@@ -81,7 +81,9 @@ The only anticipated scenario where AMP pages might approach the page-usable-tim
 
 ## Results
 
-Tests were run from "Dulles, VA" with a *regular* 3G connection using "Chrome on Nexus 5", and "Safari iOS9 on iPhone 6".
+Tests were run from "Dulles, VA" with a *regular* 3G connection using  
+- Chrome on Nexus 5, and
+- Safari iOS9 on iPhone 6.
 
 ### A news article
 
