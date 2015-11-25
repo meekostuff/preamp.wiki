@@ -180,8 +180,11 @@ and the AMP-engine could rewrite the URL so the image is served from a different
 ### Browsers should copy AMP's resource prioritizing
 
 The most surprising observation is that some browsers don't seem to prioritize resource loading at all. 
+
 In my (uncollated) testing, IE was the only browser that both prioritized web-fonts over images *and* 
-[staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full). IE also used a fallback font while waiting for the web-font to download. 
+[staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full).  
+**TODO:** Couldn't reproduce this on my local IE. Does WebPageTest have special config?
+IE also used a fallback font while waiting for the web-font to download. 
 
 Chrome seemed to prioritize [web-fonts over images](http://www.webpagetest.org/video/compare.php?tests=151125_VN_5BT-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) (although not as effectively as IE), 
 while Safari and Firefox seemed to implement no prioritization between resources.
