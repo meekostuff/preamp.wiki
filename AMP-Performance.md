@@ -2,6 +2,8 @@
 
 Comparison of page loading performance on mobile for AMP pages and equivalent static HTML pages.
 
+**WARNING:** This is still a work in progress.
+
 ## Context
 
 AMP-HTML is static-HTML with [a few restrictions](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-format.md#html-tags) 
@@ -25,17 +27,16 @@ There are a few scenarios to consider.
 1. **Scripting disabled; landing page:**  
     AMP pages will not download images or videos, so you would expect them to be faster, 
     all-the-more because images aren't competing with stylesheets and fonts for bandwidth.  
-    AMP-pages should also consume less memory.
+    AMP-pages should also consume less memory. 
 
 2. **Scripting disabled; non-landing page:**  
     Same as #1, except that stylesheets and fonts will (typically) already be in cache, 
     so both options will seem reasonably fast.  
-    <small>If the browser prerenders the page then both will seem instant. </small>
 
 3. **AMP-scripts install successfully; landing-page:**  
     AMP-pages will be hidden until AMP-scripts load, execute, conditionally wait on fonts, and perform relayout.  
     Static-HTML-pages will be downloading images in parallel with stylesheets and fonts.  
-    A performance comparison will probably depend on font-fallback behavior and how much bandwidth is required for images. 
+    A comparison will probably depend on font-loading and fallback behavior and how much bandwidth is required for images. 
 
 4. **AMP-scripts install successfully; non-landing-page:**  
     Because stylesheets and fonts (and scripts) are already in cache, both options will seem reasonably fast.  
@@ -49,7 +50,7 @@ There are a few scenarios to consider.
 
 This investigation is mostly concerned with scenario #3 
 because there are already options for making non-landing-pages fast on modern browsers when scripting is available. 
-(Even lazy-loading of images is trivial if using AJAX with History state management.) 
+(Even lazy-loading of images is trivial if using AJAX with `history.pushState`.) 
 
 
 ## Methodology
@@ -59,10 +60,12 @@ For each AMP page:
 1. Clone the page to a test server. This is the AMP test page.
 2. Copy the clone and modify the copy to remove all scripts, and replace all AMP markup with valid HTML.
     For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.  
-    If there are videos then set their `preload` attribute to `"none"`.
+    If there are videos then set their `preload` attribute to `"none"`.  
+    **TODO:** How to handle other amp-* markup?
     This is the static HTML page.
 3. Use [WebPageTest](http://www.webpagetest.org/) to run a few loading performance evaluations on different mobile devices using a 3G connection - `"Mobile 3G (1.6Mbps/768Kbps 300ms RTT)"`.
     Discard **slow** outliers.
+    **TODO:** Why just this connection?
 4. For the faster (or fastest) evaluations click on the "Filmstrip view". Record the page URL.  
    **TODO:**  Find out how long WebPageTest result pages are retained.
 5. The page-usable-time is the time of the first frame in the filmstrip with readable text (usually marked as 98-100%).   
@@ -79,7 +82,7 @@ AMP pages are hidden at least until the AMP scripts have downloaded, executed, s
 
 Naively one would expect that the page-usable-time for AMP pages is **greater than** that for equivalent static pages by *at least* the download time of the AMP scripts. 
 
-The only anticipated scenario where AMP pages might approach the page-usable-time of static HTML pages is on browsers which don't render text until external fonts download (Safari). 
+The only anticipated scenario where AMP pages might approach the page-usable-time of static HTML pages is on browsers which don't render text until external fonts download. 
 
 
 ## Results
@@ -176,16 +179,17 @@ and the AMP-engine could rewrite the URL so the image is served from a different
 ### Browsers should copy AMP's resource prioritizing
 
 The most surprising observation is that some browsers don't seem to prioritize resource loading at all. 
-In my testing, IE was the only browser that both prioritized web-fonts over images *and* 
-[staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full). 
+In my (uncollated) testing, IE was the only browser that both prioritized web-fonts over images *and* 
+[staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full). IE also used a fallback font while waiting for the web-font to download. 
 
-Chrome seemed to prioritize [web-fonts over images](http://www.webpagetest.org/video/compare.php?tests=151125_VN_5BT-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
+Chrome seemed to prioritize [web-fonts over images](http://www.webpagetest.org/video/compare.php?tests=151125_VN_5BT-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) (although not as effectively as IE), 
 while Safari and Firefox seemed to implement no prioritization between resources.
+
 
 ## Conclusion
 
 For pages that don't use web-fonts, AMP-HTML will typically take *longer* to reach a usable state than the equivalent static-HTML. 
 
 The situation for pages with web-fonts needs to be investigated more. 
-Surprisingly, browsers that won't render with a fallback-font don't prioritize web-fonts above other resources. 
+Surprisingly, browsers that won't render text with a fallback-font don't prioritize web-fonts above other resources. 
 IE seems to have the most appropriate network-prioritization
