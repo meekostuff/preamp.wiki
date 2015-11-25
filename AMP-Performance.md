@@ -58,7 +58,8 @@ For each AMP page:
 
 1. Clone the page to a test server. This is the AMP test page.
 2. Copy the clone and modify the copy to remove all scripts, and replace all AMP markup with valid HTML.
-    For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.
+    For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.  
+    If there are videos then set their `preload` attribute to `"none"`.
     This is the static HTML page.
 3. Use [WebPageTest](http://www.webpagetest.org/) to run a few loading performance evaluations on different mobile devices using a 3G connection - `"Mobile 3G (1.6Mbps/768Kbps 300ms RTT)"`.
     Discard **slow** outliers.
@@ -114,7 +115,13 @@ iPhone 6 iOS 9 - 3G   | [3.0s][amp-bbc-iphone6-safari-3g-run2], [3.0s][amp-bbc-i
 
 ### The AMP promo page
 
-Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/) of [AMP's promo page](https://www.ampproject.org/) and a [modified version](http://playground.meekostuff.net/amp/static.ampproject.org/) which uses only HTML. 
+Comparison of a [clone](http://playground.meekostuff.net/amp/www.ampproject.org/) of [AMP's promo page](https://www.ampproject.org/) and a [modified version](http://playground.meekostuff.net/amp/static.ampproject.org/) which uses only HTML.  
+The AMP promo page has a slide-show of gratuitous images which are autoplayed when visible. 
+In the modified page this slide-show is only loaded on demand. 
+In this testing the slide-show images are not loaded for either page. 
+
+**FIXME:** The Chrome results need to be rerun. It seems that Chrome on Nexus ignores the web-fonts!? 
+
 
                       | Using AMP | Using Static HTML
 ----------------------|-----------|------------------------------
@@ -144,9 +151,11 @@ iPhone 6 iOS 9 - 3G   | [4.5s][amp-ampproject-iphone6-safari-3g-run1], [4.0s][am
 
 ### Expectations confirmed
 
-Although the results vary depending on browser - and, anecdotally, connection speed - and also exhibit random variation probably due to server load and network load, in general they confirm the expectation that AMP-HTML on the landing-page will typically be slower to reach usability than the equivalent static-HTML. 
+**FIXME:** need to test on more devices for pages that use web-fonts.
 
-One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) where this might not always be the case is on browsers (like Safari) where text that is styled with external fonts is not rendered with a fallback font while waiting for the font-download to complete. On static-HTML pages image-downloading could be in contention with font-downloading. <small> What is a bit surprising is that the text-rendering on Safari [does not always occur immediately after the fonts have downloaded](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full). </small>
+Although the results vary depending on browser and also exhibit random variation probably due to server load and network load, in general they confirm the expectation that AMP-HTML on the landing-page will typically be slower to reach usability than the equivalent static-HTML. 
+
+One (not unexpected) [scenario](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) where this might not always be the case is on browsers (like Safari, and Firefox?) where text that is styled with external fonts is not rendered with a fallback font while waiting for the font-download to complete. On static-HTML pages image-downloading could be in contention with font-downloading. <small> What is a bit surprising is that the text-rendering on Safari [does not always occur immediately after the fonts have downloaded](http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full). </small>
 
 ### Advantage of up-front image loading
 
@@ -164,14 +173,19 @@ and the AMP-engine could rewrite the URL so the image is served from a different
         <img src="https://image-server.com/customer-code-here/very-large-image-resized-to-400x300.png" />
     </amp-img>
 
-### Browsers could copy AMP's resource prioritizing
+### Browsers should copy AMP's resource prioritizing
 
-The most surprising result is that browsers don't seem to prioritize resource loading. 
+The most surprising observation is that some browsers don't seem to prioritize resource loading at all. 
+In my testing, IE was the only browser that both prioritized web-fonts over images *and* 
+[staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full). 
+
+Chrome seemed to prioritize [web-fonts over images](http://www.webpagetest.org/video/compare.php?tests=151125_VN_5BT-r%3A1-c%3A0&thumbSize=200&ival=500&end=full), 
+while Safari and Firefox seemed to implement no prioritization between resources.
 
 ## Conclusion
 
+For pages that don't use web-fonts, AMP-HTML will typically take *longer* to reach a usable state than the equivalent static-HTML. 
 
-Conclusions will also depend on whether you are focusing on content being visible or page being full loaded. 
-
-
-## Further investigation
+The situation for pages with web-fonts needs to be investigated more. 
+Surprisingly, browsers that won't render with a fallback-font don't prioritize web-fonts above other resources. 
+IE seems to have the most appropriate network-prioritization
