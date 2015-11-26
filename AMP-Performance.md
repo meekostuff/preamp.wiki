@@ -62,11 +62,11 @@ For each AMP page:
 2. Copy the clone and modify the copy to remove all scripts, and replace all AMP markup with valid HTML.  
     For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.  
     For any `<video>` set `@preload="none"`.  
+    This is the static HTML page.  
     **TODO:** How to handle other AMP markup?  
-    This is the static HTML page.
 3. Use [WebPageTest](http://www.webpagetest.org/) to run a few loading performance evaluations on different mobile devices using a 3G connection - `"Mobile 3G (1.6Mbps/768Kbps 300ms RTT)"`.
+    Discard **slow** outliers.  
     **TODO:** Why just this connection type?  
-    Discard **slow** outliers.
 4. For the faster (or fastest) evaluations click on the "Filmstrip view". Record the page URL.  
    **TODO:**  Find out how long WebPageTest result pages are retained.
 5. The page-usable-time is the time of the first frame in the filmstrip with readable text (usually marked as 98-100%).   
