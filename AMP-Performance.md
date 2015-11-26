@@ -63,18 +63,18 @@ For each AMP page:
     For example, `<amp-img src="img.png"></amp-img>` becomes `<img src="img.png" />`.  
     For any `<video>` set `@preload="none"`.  
     This is the static HTML page.  
-    **TODO:** How to handle other AMP markup?  
+    (**TODO:** How to handle other AMP markup?)  
 3. Use [WebPageTest](http://www.webpagetest.org/) to run a few loading performance evaluations on different mobile devices using a 3G connection - `"Mobile 3G (1.6Mbps/768Kbps 300ms RTT)"`.
     Discard **slow** outliers.  
-    **TODO:** Why just this connection type?  
+    (**TODO:** Why just this connection type?)  
 4. For the faster (or fastest) evaluations click on the "Filmstrip view". Record the page URL.  
-   **TODO:**  Find out how long WebPageTest result pages are retained.
+    (**TODO:**  Find out how long WebPageTest result pages are retained.)
 5. The page-usable-time is the time of the first frame in the filmstrip with readable text (usually marked as 98-100%).   
-    **TODO:** Why not some other metric instead / also?
+    (**TODO:** Why not some other metric instead / also?)
 6. The network-waterfall is important context to the result and for discussion.  
     **TODO:** Should this be part of methodology? 
 
-**NOTE:** This methodology doesn't compare UI or scrolling performance of loaded or loading pages. 
+**NOTE:** This methodology doesn't compare UI or scrolling "snapiness" of loaded or loading pages. 
 
 
 ## Expectations
@@ -191,7 +191,7 @@ IE11 - 3G             | [8.0s][amp-ampproject-ie11-3g-run1], [6.5s][amp-ampproje
 [ampproject-ie11-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:4-c:0&ival=500&end=full "Run4 - 3.0s"
 [ampproject-ie11-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:5-c:0&ival=500&end=full "Run5 - 2.5s"
 
-**TODO:** test more browsers, devices, connection-types
+(**TODO:** test more browsers, devices, connection-types)
 
 ## Discussion
 
@@ -246,7 +246,7 @@ The most surprising observation is that some browsers don't seem to prioritize r
 
 In my testing, IE was the only browser that both prioritized web-fonts over images *and* 
 [staggered image requests](http://www.webpagetest.org/video/compare.php?tests=151125_ST_3VS-r%3A1-c%3A0&thumbSize=200&ival=500&end=full).  
-**TODO:** Couldn't reproduce this on my local IE. Does WebPageTest have special config? Is this an IE behavior when going through a proxy?  
+(**TODO:** Couldn't reproduce this on my local IE. Does WebPageTest have special config? Is this an IE behavior when going through a proxy?)  
 IE also used a fallback font while waiting for the web-font to download. 
 
 Chrome seemed to prioritize [web-fonts over images](http://www.webpagetest.org/video/compare.php?tests=151125_VN_5BT-r%3A1-c%3A0&thumbSize=200&ival=500&end=full) (although not as effectively as IE), 
