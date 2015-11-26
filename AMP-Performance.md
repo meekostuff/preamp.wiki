@@ -257,6 +257,6 @@ while Safari and Firefox seemed to implement no prioritization between resources
 
 For pages that don't use web-fonts, AMP-HTML will typically take *longer* to reach a usable state than the equivalent static-HTML. 
 
-The situation for pages with web-fonts needs to be investigated more. 
+The situation for pages with web-fonts needs to be investigated more.  
 Surprisingly, browsers that won't render text with a fallback-font don't prioritize web-fonts above other resources. 
-IE seems to have the most appropriate network-prioritization
+IE seems to have the most appropriate network-prioritization. 
