@@ -34,7 +34,7 @@ For example, `<video>` has a `preload` attribute which can be set to `"none"`
 
     <video preload="none">...</video>
 
-Images can be replaced with meaningful markup, for instance
+Images can be replaced with meaningful markup. For instance
 
     <img src="...">
 can be replaced with 
@@ -56,7 +56,7 @@ One way to achieve this is with
 [combine this method with `<plaintext>` insertion](https://hacks.mozilla.org/2013/03/capturing-improving-performance-of-the-adaptive-web/)
 although it does have [issues on Firefox](https://github.com/mobify/mobifyjs/issues/121). 
 
-The biggest problem with this approach is that an unhandled error in scripting results in a blank page. 
+The biggest problem with this approach is that an unhandled script error results in a blank page. 
 
 
 ## 2. Replace the document
@@ -65,16 +65,32 @@ Another way to replace the browsing context is a javascript redirect to another 
 
     location.replace(viewer_page_url);
 
-The viewer page can determine the landing-page with `document.referrer` and load it with XMLHttpRequest which DOES NOT load embedded content. 
+The viewer page can determine the landing-page with `document.referrer` and load it with XMLHttpRequest which DOES NOT load embedded content.  
+**TODO:** Notes on waiting for DOMContentLoaded plus appropriate caching or sessionStorage to ensure the XHR is "instant"
 
 The address-bar URL can be pointed back to the landing-page with `history.replaceState()`. 
-Older browsers which do not support this feature MUST be treated as if scripting is disabled. 
+This means that the viewer-page and landing-page must satisfy same-site restrictions. 
+Older browsers which do not support this `history.replaceState` MUST be treated as if scripting is disabled. 
 
-This approach also has the problem that an unhandled error results in a blank page.
+The biggest problem with this approach is that you can't be certain the viewer-page exists without loading the page. 
+
+This approach also has the problem that an unhandled script error results in a blank page.
 
 
-## 11. Browsers provide a way to disable the preloader. 
+## 10. Browsers could provide a way to disable the preloader. 
 
 There would be no need for any of these solutions (including AMP) 
 if browsers hadn't switched on preloading without providing a way to switch it off. 
 
+
+## 11. Service Worker
+
+Service Workers could be used to either:
+
+- rewrite the page before browser even starts parsing (like #1 but better)
+- redirect to a viewer page that is not only precached, 
+    but also has all its stylesheets, fonts, scripts, etc precached (like #2 but better).
+
+The biggest issue with this option is that a service-worker won't be ready the first time someone visits a site.
+
+And, of course, not all browsers implement Service Worker. Yet.
