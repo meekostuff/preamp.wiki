@@ -1,5 +1,6 @@
 # HOWTO prevent preloading of embedded content in the browser
 
+
 ## Context
 
 AMP-HTML disallows HTML elements which embed content - `<img>`, `<video>`, `<audio>`, `<iframe>`, etc -
@@ -33,8 +34,14 @@ For example, `<video>` has a `preload` attribute which can be set to `"none"`
 
     <video preload="none">...</video>
 
-Or an `<img src="...">` element can be replaced with `<a rel="embed image" href="...">Image description</a>` 
-which is useful even if javascript doesn't load.
+Images can be replaced with meaningful markup, for instance
+
+    <img src="...">
+can be replaced with 
+
+    <a rel="embed image" href="...">Image description</a>
+which is useful even if browser-scripting fails. 
+
 
 ## 1. Rewrite the document
 
@@ -42,13 +49,32 @@ Replacing the current browsing context with a new one will halt the preloader.
 One way to achieve this is with
 
     document.open('text/html', 'replace');
-    document.write(desired_markup);
+    document.write(modified_markup);
     document.close();
 
-[Mobify](https://mobify.com) 
+[Mobify](https://mobifyjs.com) 
 [combine this method with `<plaintext>` insertion](https://hacks.mozilla.org/2013/03/capturing-improving-performance-of-the-adaptive-web/)
 although it does have [issues on Firefox](https://github.com/mobify/mobifyjs/issues/121). 
 
+The biggest problem with this approach is that an unhandled error in scripting results in a blank page. 
+
+
 ## 2. Replace the document
 
+Another way to replace the browsing context is a javascript redirect to another page, such as
+
+    location.replace(viewer_page_url);
+
+The viewer page can determine the landing-page with `document.referrer` and load it with XMLHttpRequest which DOES NOT load embedded content. 
+
+The address-bar URL can be pointed back to the landing-page with `history.replaceState()`. 
+Older browsers which do not support this feature MUST be treated as if scripting is disabled. 
+
+This approach also has the problem that an unhandled error results in a blank page.
+
+
+## 11. Browsers provide a way to disable the preloader. 
+
+There would be no need for any of these solutions (including AMP) 
+if browsers hadn't switched on preloading without providing a way to switch it off. 
 
