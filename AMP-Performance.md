@@ -131,6 +131,9 @@ In this testing the slide-show images are not loaded for either page.
 ----------------------|-----------|------------------------------
 Nexus 5 - Chrome - 3G | [3.5s][amp-ampproject-nexus5-chrome-3g-run2], [4.5s][amp-ampproject-nexus5-chrome-3g-run3] | [3.5s][ampproject-nexus5-chrome-3g-run1], [2.5s][ampproject-nexus5-chrome-3g-run2], [2.0s][ampproject-nexus5-chrome-3g-run3]
 iPhone 6 iOS 9 - 3G   | [4.5s][amp-ampproject-iphone6-safari-3g-run1], [4.0s][amp-ampproject-iphone6-safari-3g-run2], [4.0s][amp-ampproject-iphone6-safari-3g-run3] | [4.5s][ampproject-iphone6-safari-3g-run1], [3.5s][ampproject-iphone6-safari-3g-run2], [4.5s][ampproject-iphone6-safari-3g-run3]
+Motorola G - Chrome - 3G | [5.5s][amp-ampproject-motorolag-3g-run1], [5.5s][amp-ampproject-motorolag-3g-run2], [5.0s][amp-ampproject-motorolag-3g-run3], [5.0s][amp-ampproject-motorolag-3g-run4], [6.0s][amp-ampproject-motorolag-3g-run5] | [4.5s][ampproject-motorolag-3g-run1], [6.0s][ampproject-motorolag-3g-run2], [6.0s][ampproject-motorolag-3g-run3], [5.5s][ampproject-motorolag-3g-run4], [5.5s][ampproject-motorolag-3g-run5]
+Firefox - 3G          | [4.0s][amp-ampproject-firefox-3g-run1], [4.0s][amp-ampproject-firefox-3g-run2], [4.5s][amp-ampproject-firefox-3g-run3], [4.0s][amp-ampproject-firefox-3g-run4], [3.5s][amp-ampproject-firefox-3g-run5] | [5.0s][ampproject-firefox-3g-run1], [4.5s][ampproject-firefox-3g-run2], [5.0s][ampproject-firefox-3g-run3], [5.0s][ampproject-firefox-3g-run4], [4.0s][ampproject-firefox-3g-run5]
+IE11 - 3G             | [8.0s][amp-ampproject-ie11-3g-run1], [6.5s][amp-ampproject-ie11-3g-run2], [6.5s][amp-ampproject-ie11-3g-run3], [6.0s][amp-ampproject-ie11-3g-run4], [7.5s][amp-ampproject-ie11-3g-run5] | [2.5s][ampproject-ie11-3g-run1], [2.5s][ampproject-ie11-3g-run2], [2.5s][ampproject-ie11-3g-run3], [3.0s][ampproject-ie11-3g-run4], [2.5s][ampproject-ie11-3g-run5]
 
 [amp-ampproject-nexus5-chrome-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
 [amp-ampproject-nexus5-chrome-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151119_SK_55A-r%3A3-c%3A0&thumbSize=200&ival=500&end=full 
@@ -146,6 +149,42 @@ iPhone 6 iOS 9 - 3G   | [4.5s][amp-ampproject-iphone6-safari-3g-run1], [4.0s][am
 [ampproject-iphone6-safari-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A1-c%3A0&thumbSize=200&ival=500&end=full 
 [ampproject-iphone6-safari-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A2-c%3A0&thumbSize=200&ival=500&end=full 
 [ampproject-iphone6-safari-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151120_WP_14JV-r%3A3-c%3A0&thumbSize=200&ival=500&end=full
+
+[amp-ampproject-motorolag-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151125_15_CG6-r:1-c:0&ival=500&end=full "Run1 - 5.5s"
+[amp-ampproject-motorolag-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151125_15_CG6-r:2-c:0&ival=500&end=full "Run2 - 5.5s"
+[amp-ampproject-motorolag-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151125_15_CG6-r:3-c:0&ival=500&end=full "Run3 - 5.0s"
+[amp-ampproject-motorolag-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151125_15_CG6-r:4-c:0&ival=500&end=full "Run4 - 5.0s"
+[amp-ampproject-motorolag-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151125_15_CG6-r:5-c:0&ival=500&end=full "Run5 - 6.0s"
+
+[ampproject-motorolag-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151125_QF_CGH-r:1-c:0&ival=500&end=full "Run1 - 4.5s"
+[ampproject-motorolag-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151125_QF_CGH-r:2-c:0&ival=500&end=full "Run2 - 6.0s"
+[ampproject-motorolag-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151125_QF_CGH-r:3-c:0&ival=500&end=full "Run3 - 6.0s"
+[ampproject-motorolag-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151125_QF_CGH-r:4-c:0&ival=500&end=full "Run4 - 5.5s"
+[ampproject-motorolag-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151125_QF_CGH-r:5-c:0&ival=500&end=full "Run5 - 5.5s"
+
+[amp-ampproject-firefox-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151125_NE_HSE-r:1-c:0&ival=500&end=full "Run1 - 4.0s"
+[amp-ampproject-firefox-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151125_NE_HSE-r:2-c:0&ival=500&end=full "Run2 - 4.0s"
+[amp-ampproject-firefox-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151125_NE_HSE-r:3-c:0&ival=500&end=full "Run3 - 4.5s"
+[amp-ampproject-firefox-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151125_NE_HSE-r:4-c:0&ival=500&end=full "Run4 - 4.0s"
+[amp-ampproject-firefox-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151125_NE_HSE-r:5-c:0&ival=500&end=full "Run5 - 3.5s"
+
+[ampproject-firefox-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151125_YH_HS0-r:1-c:0&ival=500&end=full "Run1 - 5.0s"
+[ampproject-firefox-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151125_YH_HS0-r:2-c:0&ival=500&end=full "Run2 - 4.5s"
+[ampproject-firefox-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151125_YH_HS0-r:3-c:0&ival=500&end=full "Run3 - 5.0s"
+[ampproject-firefox-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151125_YH_HS0-r:4-c:0&ival=500&end=full "Run4 - 5.0s"
+[ampproject-firefox-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151125_YH_HS0-r:5-c:0&ival=500&end=full "Run5 - 4.0s"
+
+[amp-ampproject-ie11-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151126_WG_2ZT-r:1-c:0&ival=500&end=full "Run1 - 8.0s"
+[amp-ampproject-ie11-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151126_WG_2ZT-r:2-c:0&ival=500&end=full "Run2 - 6.5s"
+[amp-ampproject-ie11-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151126_WG_2ZT-r:3-c:0&ival=500&end=full "Run3 - 6.5s"
+[amp-ampproject-ie11-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151126_WG_2ZT-r:4-c:0&ival=500&end=full "Run4 - 6.0s"
+[amp-ampproject-ie11-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151126_WG_2ZT-r:5-c:0&ival=500&end=full "Run5 - 7.5s"
+
+[ampproject-ie11-3g-run1]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:1-c:0&ival=500&end=full "Run1 - 2.5s"
+[ampproject-ie11-3g-run2]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:2-c:0&ival=500&end=full "Run2 - 2.5s"
+[ampproject-ie11-3g-run3]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:3-c:0&ival=500&end=full "Run3 - 2.5s"
+[ampproject-ie11-3g-run4]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:4-c:0&ival=500&end=full "Run4 - 3.0s"
+[ampproject-ie11-3g-run5]: http://www.webpagetest.org/video/compare.php?tests=151126_59_316-r:5-c:0&ival=500&end=full "Run5 - 2.5s"
 
 **TODO:** test more browsers, devices, connection-types
 
