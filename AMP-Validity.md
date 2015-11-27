@@ -1,20 +1,20 @@
 # Is AMP-HTML valid HTML?
 
-### No. Validators complain.
+#### No. Validators complain.
 
 But validators get updated.
 
-### No. AMP-HTML custom-elements aren't in the HTML spec.
+#### No. AMP-HTML custom-elements aren't in the HTML spec.
 
 But HTML is designed to be tolerant of unknown elements. 
 And custom-elements may be referenced by the spec 
 [in the future](http://www.w3.org/standards/techs/components#w3c_all). 
 
-### No. AMP-HTML creates [new unprefixed attributes](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-layout.md#placeholder) on HTML elements.
+#### No. AMP-HTML creates [new unprefixed attributes](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-layout.md#placeholder) on HTML elements.
 
 This is a problem. 
 
-### No. AMP-HTML requires the replacement of well-known elements for embedded content links with custom-elements. 
+#### No. AMP-HTML requires the replacement of well-known elements for embedded content links with custom-elements. 
 
 This is ok if the custom-elements contain content which represents the resource. 
 
@@ -33,10 +33,10 @@ This is still useful if the AMP-engine isn't available.
 
 This is a problem, but it could easily be addressed by requiring specific AMP elements to retrieve their source URL from a hyperlink element. 
 
-### No. In five years Google will probably have abandoned AMP.
+#### No. In five years Google will probably have abandoned AMP.
 
 Don't use AMP-HTML as the canonical rendering for your pages. 
 
-### Maybe. If you can get short-term value out it and no-one complains then don't worry.
+#### Maybe. If you can get short-term value out it and no-one complains then don't worry.
 
 Ultimately, the markup a content-generator creates is their choice. 
