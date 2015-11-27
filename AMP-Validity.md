@@ -30,7 +30,7 @@ For example:
 This is still useful if the AMP-engine isn't available.
 
 OTOH, a lot of embedded media is gratuitous or at best tangential to the primary content. 
-You could argue that it is a *good thing* that this type of resource link has no default meaning. 
+You could argue that it is a *good thing* that these resource links aren't marked up with HTML.
 
 ### No. In practice semantic issues are an afterthought as long as "it looks ok in my browser". 
 
