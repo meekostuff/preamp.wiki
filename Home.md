@@ -1,3 +1,3 @@
-- [Is AMP fast?](AMP-Performance)  
 - [Is AMP valid?](AMP-Validity)
+- [Is AMP fast?](AMP-Performance)  
 - [Defeating the preloader](Defeating-the-preloader)
