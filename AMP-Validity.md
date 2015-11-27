@@ -29,9 +29,12 @@ For example:
 
 This is still useful if the AMP-engine isn't available.
 
+OTOH, a lot of embedded media is gratuitous or at best tangential to the primary content. 
+You could argue that it is a *good thing* that this type of resource link has no default meaning. 
+
 ### No. In practice semantic issues are an afterthought as long as "it looks ok in my browser". 
 
-This is a problem, but it could easily be addressed by requiring specific AMP elements to retrieve their source URL from a hyperlink element. 
+This is a problem, but it could easily be addressed by **requiring** content-embedding AMP-elements to retrieve their source URL from a descendant hyperlink element. 
 
 #### No. In five years Google will probably have abandoned AMP.
 
