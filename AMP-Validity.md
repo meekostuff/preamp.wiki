@@ -10,7 +10,7 @@ But HTML is designed to be tolerant of unknown elements.
 And custom-elements may be referenced by the spec 
 [in the future](http://www.w3.org/standards/techs/components#w3c_all). 
 
-#### No. AMP-HTML creates [new unprefixed attributes](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-layout.md#placeholder) on HTML elements.
+#### No. AMP-HTML creates [new HTML attributes](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-layout.md#placeholder) on HTML elements.
 
 This is a problem. 
 
