@@ -30,7 +30,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 
 - `<img src="image.ext">`: all attributes copied.
 
-**NOT IMPLEMENTED:** 
+**UNIMPLEMENTED IDEAS:** 
 
 - `<a rel="embed image" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
 - `<object>` ??
@@ -40,7 +40,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 - `<video>`: all attributes copied.
     Always set `@preload="none"`.
 
-**NOT IMPLEMENTED:** 
+**UNIMPLEMENTED IDEAS:** 
 
 - `<a rel="embed video" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
 - `<object>` ??
@@ -49,7 +49,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 
 - `<marquee>`: all attributes copied
 
-**NOT IMPLEMENTED:** 
+**UNIMPLEMENTED IDEAS:** 
 
 - `<object>` ??
 
