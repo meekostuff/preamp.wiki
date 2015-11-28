@@ -1,15 +1,16 @@
 # preAMP HTML
 
-preAMP preprocesses HTML pages into AMP-HTML pages. 
+preAMP preprocesses HTML pages into AMP-HTML which is inserted into a view-page. 
 
-This page provides recommendations for generating the HTML page and a reference for HTML to AMP-HTML conversion.
+This guide provides recommendations for generating the HTML page and a reference for HTML to AMP-HTML conversion.
 
 **WARNING: preAMP is experimental. DO NOT use in production.**
-*However, the pages and sites that work with preAMP should work well without preAMP.*
+*However, the pages and sites that follow this guide should work well with or without preAMP.*
 
 ## Recommendations
 
-- The AMP engine is expected to provide the rich UI - the HTML page isn't. 
+- The AMP engine provides the rich UI and the viewer-page provides the advanced styling -  
+    the HTML page is just primary content.
 - Think of your HTML page as a minimum-viable page - robustness through simplicity.
 - Only add the bare minimum of auxiliary content - the rest can be lazy-loaded.
 - Make the page accessible by using semantic HTML rather than ARIA.
@@ -33,7 +34,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 **UNIMPLEMENTED IDEAS:** 
 
 - `<a rel="embed image" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
-- `<object>` ??
+- `<object>`: Use an inert object tag??
 
 ### `<amp-video>`
 
@@ -43,7 +44,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 **UNIMPLEMENTED IDEAS:** 
 
 - `<a rel="embed video" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
-- `<object>` ??
+- `<object>`: use an inert object tag??
 
 ### `<amp-carousel>`
 
@@ -60,3 +61,5 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 **UNIMPLEMENTED IDEAS:** 
 
 - `<font size="auto">` ??
+    This would be the approximate semantic equivalent, but wouldn't be recommended markup.
+
