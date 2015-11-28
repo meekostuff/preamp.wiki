@@ -28,7 +28,7 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 
 ### `<amp-img src="image.ext">`
 
-- `<img src="image.ext">`: all attributes copied.
+- `<img src="image.ext">`: all attributes copied. 
 
 **UNIMPLEMENTED IDEAS:** 
 
@@ -47,7 +47,9 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 
 ### `<amp-carousel>`
 
-- `<marquee>`: all attributes copied
+- `<marquee>`: all attributes copied.
+    In some situations `<marquee>` can implement an approximation to carousels (but not on Chrome).  
+    But in general this isn't recommended markup. Use an alternative when one becomes available.
 
 **UNIMPLEMENTED IDEAS:** 
 
@@ -55,6 +57,6 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 
 ### `<amp-fit-text>`
 
-**NOT IMPLEMENTED:**
+**UNIMPLEMENTED IDEAS:** 
 
 - `<font size="auto">` ??
