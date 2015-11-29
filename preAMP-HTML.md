@@ -1,6 +1,6 @@
 # preAMP HTML
 
-preAMP preprocesses HTML pages into AMP-HTML which is inserted into a view-page. 
+preAMP preprocesses HTML pages into AMP-HTML which is inserted into a viewer-page. 
 
 This guide provides recommendations for generating the HTML page and a reference for HTML to AMP-HTML conversion.
 
