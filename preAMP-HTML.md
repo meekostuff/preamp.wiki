@@ -1,6 +1,8 @@
 # preAMP HTML
 
 preAMP preprocesses HTML pages into AMP-HTML which is inserted into a viewer-page. 
+This preprocessing only occurs if the AMP-engine is supported in the current browsing context,
+otherwise the HTML page will be displayed as-is. 
 
 This guide provides recommendations for generating the HTML page and a reference for HTML to AMP-HTML conversion.
 
