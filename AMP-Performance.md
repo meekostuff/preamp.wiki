@@ -2,6 +2,9 @@
 
 Comparison of page loading performance on mobile for AMP pages and equivalent static HTML pages.
 
+**NOTE:** Whether comparing AMP to static HTML is fair - or 
+what such a comparison says about AMP being fast or not - 
+is for the reader to decide.  
 **WARNING:** This is still a work in progress.
 
 ## Context
