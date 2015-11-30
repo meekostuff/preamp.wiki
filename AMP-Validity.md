@@ -14,9 +14,9 @@ And custom-elements may be referenced by the spec
 
 This is a problem. 
 
-#### No. AMP-HTML requires the replacement of well-known elements for embedded content links with custom-elements. 
+#### No. AMP-HTML requires the custom-elements for embedded content. 
 
-This is ok if the custom-elements contain content which represents the resource. 
+This is ok if the custom-element contains content which represents its resource. 
 
 > By default a custom tag has no special meaning at all. It represents its children.  
 > <cite>[Custom Element Semantics](http://www.w3.org/TR/custom-elements/#semantics)</cite>
@@ -32,12 +32,22 @@ This is still useful if the AMP-engine isn't available.
 OTOH, a lot of embedded media is gratuitous or at best tangential to the primary content. 
 You could argue that it is a *good thing* that these resource links aren't marked up with HTML.
 
-### No. In practice semantic issues are an afterthought as long as "it looks ok in my browser". 
+#### No. In practice semantic issues are an afterthought as long as "it looks ok in my browser". 
 
-This is a problem, but it could easily be addressed by **requiring** content-embedding AMP-elements to retrieve their source URL from a descendant hyperlink element. 
+This is a problem, but for core-elements it could be addressed by **requiring** content-embedding AMP-elements to retrieve their source URL from a descendant hyperlink element. For example:
+
+    <amp-img>
+        <a href="image.jpg">Image descriptions</a>
+    </amp-img>
+
+This wouldn't help with vendor-supplied custom elements which replace "link-by-URL" with "link-by-reference", 
+such as
+
+    <amp-twitter data-tweetid="585110598171631616"></amp-twitter>
 
 #### No. In five years Google will probably have abandoned AMP.
 
+In five years probably no-one will be arguing that AMP-HTML is valid HTML.  
 Don't use AMP-HTML as the canonical rendering for your pages. 
 
 #### Maybe. If you can get short-term value out it and no-one complains then don't worry.
