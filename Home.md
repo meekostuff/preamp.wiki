@@ -17,7 +17,6 @@ This allows pages to be delivered as plain-old-semantic-HTML
 which is rendered as-is when scripting is disabled or blocked or the AMP engine is unsupported by the browser. 
 
 **WARNING:** Converting the page to AMP-HTML in the browser doesn't mean it will have Google's seal of approval. 
-It may, but probably won't. 
 
 ## Demos
 
