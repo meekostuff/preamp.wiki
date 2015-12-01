@@ -22,10 +22,13 @@ This guide provides recommendations for generating the HTML page and a reference
     + Don't worry about responsive layout.
 - For non-essential embedded content - images, videos, popular-links, etc - 
     consider using 
+    
         <a rel="embed image|video|content" href="...">
     or 
+    
         <link rel="embed image|video|content" href="...">
-    instead of, for example
+    instead of, for example 
+    
         <img src="...">
     This will be lazy-loaded if the AMP-environment installs, 
     and will be a hyperlink (manual downloading) if it doesn't. 
