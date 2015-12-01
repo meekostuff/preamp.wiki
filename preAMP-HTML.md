@@ -42,7 +42,7 @@ lists AMP-HTML elements and what HTML elements are translated to them.
 
 The following are UNIMPLEMENTED IDEAS unless otherwise noted.
 
-### `<amp-img>`
+#### `<amp-img>`
 
 The current implementation translates `<img src="..">` and `<a rel="embed image" href="...">`.
 
@@ -51,7 +51,7 @@ Possible alternatives:
 - `<picture>`: Find the most appropriate child `<source>` and map it to `<amp-img>`
 - `<object>`: Must use an unsupported object type. 
 
-### `<amp-video>`
+#### `<amp-video>`
 
 The current implementation translates `<video src="..">` and `<a rel="embed video" href="...">`.
 
@@ -59,23 +59,22 @@ Possible alternatives:
 
 - `<object>`: Must use an unsupported object type. 
 
-### `<amp-carousel>`
+#### `<amp-carousel>`
 
 The current implementation translates `<marquee>` which is the approximate semantic equivalent, 
 but this reduces the accessibility and validity of the HTML page.
 
 Possible alternatives:
 
-- ???
 - `<aside><ul><li><details/></li><li><details/></li></ul></aside>`:  
     This might be the semantic equivalent of a typical use-case.
 - `<aside><figure/><figure/></aside>`:  
     Or this.
 
-### `<amp-fit-text>`
+#### `<amp-fit-text>`
 
 Not currently implemented. 
 
 Possible alternatives:
-- `<font size="auto">` ??
+- `<font size="auto">`:
     This would be the approximate semantic equivalent, but wouldn't be recommended markup.
