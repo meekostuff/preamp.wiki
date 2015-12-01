@@ -1,6 +1,6 @@
 # preAMP HTML
 
-preAMP preprocesses HTML pages into AMP-HTML which is inserted into a viewer-page. 
+preAMP preprocesses HTML pages into AMP-HTML, which is then inserted into a viewer-page. 
 This preprocessing only occurs if the AMP-engine is supported in the current browsing context,
 otherwise the HTML page will be displayed as-is. 
 
@@ -16,11 +16,19 @@ This guide provides recommendations for generating the HTML page and a reference
 - Think of your HTML page as a minimum-viable page - robustness through simplicity.
 - Only add the bare minimum of auxiliary content - the rest can be lazy-loaded.
 - Make the page accessible by using semantic HTML rather than ARIA.
-- Don't use javascript.
+- Don't use javascript (except for the preAMP boot-script).
 - Use minimal styling.
     + A single-column layout is most likely to work on every device.
     + Don't worry about responsive layout.
-
+- For non-essential embedded content - images, videos, popular-links, etc - 
+    consider using 
+        <a rel="embed image|video|content" href="...">
+    or 
+        <link rel="embed image|video|content" href="...">
+    instead of, for example
+        <img src="...">
+    This will be lazy-loaded if the AMP-environment installs, 
+    and will be a hyperlink (manual downloading) if it doesn't. 
 
 ## AMP-HTML targets
 
@@ -32,10 +40,10 @@ This section lists the AMP-HTML elements and what HTML elements are translated t
 ### `<amp-img src="image.ext">`
 
 - `<img src="image.ext">`: all attributes copied. 
+- `<a rel="embed image" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. 
 
 **UNIMPLEMENTED IDEAS:** 
 
-- `<a rel="embed image" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
 - `<object>`: Use an inert object tag??
 
 ### `<amp-video>`
