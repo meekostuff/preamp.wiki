@@ -20,6 +20,7 @@ This guide provides recommendations for generating the HTML page and a reference
 - Use minimal styling.
     + A single-column layout is most likely to work on every device.
     + Don't worry about responsive layout.
+- **Always** use `@preload="none"` on `<video>`, `<audio>`.
 - For non-essential images, videos, popular-links, etc 
     consider using 
     
@@ -36,43 +37,45 @@ This guide provides recommendations for generating the HTML page and a reference
 ## AMP-HTML targets
 
 preAMP translate specific HTML to AMP-HTML.  
-This section lists the AMP-HTML elements and what HTML elements are translated to them.  
+The [Preprocessing](https://github.com/meekostuff/preamp#preprocessing) section in the project's README 
+lists AMP-HTML elements and what HTML elements are translated to them.  
 
-**WARN:** Expect this section to change / expand.
+The following are UNIMPLEMENTED IDEAS unless otherwise noted.
 
-### `<amp-img src="image.ext">`
+### `<amp-img>`
 
-- `<img src="image.ext">`: all attributes copied. 
-- `<a rel="embed image" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. 
+The current implementation translates `<img src="..">` and `<a rel="embed image" href="...">`.
 
-**UNIMPLEMENTED IDEAS:** 
+Possible alternatives:
 
-- `<object>`: Use an inert object tag??
+- `<picture>`: Find the most appropriate child `<source>` and map it to `<amp-img>`
+- `<object>`: Must use an unsupported object type. 
 
 ### `<amp-video>`
 
-- `<video>`: all attributes copied.
-    Always set `@preload="none"`.
+The current implementation translates `<video src="..">` and `<a rel="embed video" href="...">`.
 
-**UNIMPLEMENTED IDEAS:** 
+Possible alternatives:
 
-- `<a rel="embed video" href="image.ext">`: all attributes copied.  `.textContent` -> `@alt`. `@data-width`, `@data-height`??
-- `<object>`: use an inert object tag??
+- `<object>`: Must use an unsupported object type. 
 
 ### `<amp-carousel>`
 
-- `<marquee>`: all attributes copied.
-    In some situations `<marquee>` can implement an approximation to carousels (but not on Chrome).  
-    But in general this isn't recommended markup. Use an alternative when one becomes available.
+The current implementation translates `<marquee>` which is the approximate semantic equivalent, 
+but this reduces the accessibility and validity of the HTML page.
 
-**UNIMPLEMENTED IDEAS:** 
+Possible alternatives:
 
-- `<object>` ??
+- ???
+- `<aside><ul><li><details/></li><li><details/></li></ul></aside>`:  
+    This might be the semantic equivalent of a typical use-case.
+- `<aside><figure/><figure/></aside>`:  
+    Or this.
 
 ### `<amp-fit-text>`
 
-**UNIMPLEMENTED IDEAS:** 
+Not currently implemented. 
 
+Possible alternatives:
 - `<font size="auto">` ??
     This would be the approximate semantic equivalent, but wouldn't be recommended markup.
-
