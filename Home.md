@@ -1,3 +1,5 @@
+- [preAMP HTML](preAMP-HTML)
+- [Samples](Samples)
 - [Is AMP valid?](AMP-Validity)
 - [Is AMP fast?](AMP-Performance)  
 - [Defeating the preloader](Defeating-the-preloader)
