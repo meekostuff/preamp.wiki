@@ -20,7 +20,7 @@ This guide provides recommendations for generating the HTML page and a reference
 - Use minimal styling.
     + A single-column layout is most likely to work on every device.
     + Don't worry about responsive layout.
-- For non-essential embedded content - images, videos, popular-links, etc - 
+- For non-essential images, videos, popular-links, etc 
     consider using 
     
         <a rel="embed image|video|content" href="...">
