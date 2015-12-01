@@ -8,8 +8,25 @@
 
 2. Yes, if you use browser-scripting to pre-process your valid HTML into AMP-HTML before it can be handled by the AMP engine. 
 
+preAMP runs in the browser to translates HTML markup into AMP-HTML. 
+In particular, it converts HTML elements which represent embedded-content - `<img>`, `<video>`, etc - 
+into the equivalent AMP elements - `<amp-img>`, `<amp-video>`, etc - 
+before the associated resources are downloaded. 
 
+This allows pages to be delivered as plain-old-semantic-HTML 
+which is rendered as-is when scripting is disabled or blocked or the AMP engine is unsupported by the browser. 
 
+**WARNING:** Converting the page to AMP-HTML in the browser doesn't mean it will have Google's seal of approval. 
+It may, but probably won't. 
+
+## Demos
+
+On supported browsers with scripting enabled these demos will be rendered under control of the AMP-engine.  
+Otherwise they will be rendered as static-HTML.  
+In either case the embedded content - images and videos - should display.
+
+- [Modified AMP promo page](http://playground.meekostuff.net/amp/preamp.ampproject.org/)
+- [Modified BBC news item](http://playground.meekostuff.net/amp/preamp.bbc.com/)
 
 ## See also
 
