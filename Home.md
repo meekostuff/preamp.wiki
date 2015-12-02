@@ -8,7 +8,7 @@
 
 2. Yes, if you use browser-scripting to pre-process your valid HTML into AMP-HTML before it can be handled by the AMP engine. 
 
-preAMP runs in the browser to translates HTML markup into AMP-HTML. 
+preAMP runs in the browser to translate HTML markup into AMP-HTML. 
 In particular, it converts HTML elements which represent embedded-content - `<img>`, `<video>`, etc - 
 into the equivalent AMP elements - `<amp-img>`, `<amp-video>`, etc - 
 before the associated resources are downloaded. 
