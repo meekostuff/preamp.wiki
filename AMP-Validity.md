@@ -47,8 +47,11 @@ such as
 
 #### No. In five years Google will probably have abandoned AMP.
 
+AMP-HTML is an alternative static-HTML. There won't be anything it could do that browsers could not.  
+So the useful features of AMP will be incorporated into mainstream browsers. 
+And the bad ideas - like web-site specific custom-elements - will (eventually) be stigmatized. 
 In five years probably no-one will be arguing that AMP-HTML is valid HTML.  
-Don't use AMP-HTML as the canonical rendering for your pages. 
+So don't use AMP-HTML as the canonical rendering for your pages. 
 
 #### Maybe. If you can get short-term value out it and no-one complains then don't worry.
 
