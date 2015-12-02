@@ -34,7 +34,8 @@ You could argue that it is a *good thing* that these resource links aren't marke
 
 #### No. In practice semantic issues are an afterthought as long as "it looks ok in my browser". 
 
-This is a problem, but for core-elements it could be addressed by **requiring** content-embedding AMP-elements to retrieve their source URL from a descendant hyperlink element. For example:
+This is a problem. 
+But for core-elements it could be addressed by **requiring** content-embedding AMP-elements to retrieve their source URL from a descendant hyperlink element. For example:
 
     <amp-img>
         <a href="image.jpg">Image descriptions</a>
@@ -51,7 +52,8 @@ AMP-HTML is an alternative static-HTML. There won't be anything it could do that
 So the useful features of AMP will be incorporated into mainstream browsers. 
 And the bad ideas - like web-site specific custom-elements - will (eventually) be stigmatized. 
 In five years probably no-one will be arguing that AMP-HTML is valid HTML.  
-So don't use AMP-HTML as the canonical rendering for your pages. 
+
+So don't use AMP-HTML in the canonical document for your pages. 
 
 #### Maybe. If you can get short-term value out it and no-one complains then don't worry.
 
