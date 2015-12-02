@@ -29,6 +29,8 @@ In either case the embedded content - images and videos - should display.
 
 ## See also
 
+- [Installation](https://github.com/meekostuff/preamp/#installation)
+- [Quick start](https://github.com/meekostuff/preamp/#quick-start)
 - [preAMP HTML](preAMP-HTML)
 - [Samples](Samples)
 - [Is AMP valid?](AMP-Validity)
