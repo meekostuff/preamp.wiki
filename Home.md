@@ -2,7 +2,7 @@
 
 **WARNING:** This project is still experimental. DO NOT USE IN PRODUCTION
 
-**Question:** Can you create an AMP-powered site without giving up on valid HTML content?
+**Question:** Can you create an [AMP-powered](https://www.ampproject.org/) site without giving up on valid HTML content?
 
 1. No. AMP dictates that your pages must replace some valid HTML tags with AMP-specified custom-elements. 
 
