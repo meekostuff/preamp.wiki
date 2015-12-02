@@ -20,7 +20,7 @@ which is rendered as-is when scripting is disabled or blocked or the AMP engine 
 
 ## Demos
 
-On supported browsers with scripting enabled these demos will be rendered under control of the AMP-engine.  
+On supported browsers with scripting enabled these demos will be rendered under control of the AMP-engine. 
 Otherwise they will be rendered as static-HTML.  
 In either case the embedded content - images and videos - should display.
 
