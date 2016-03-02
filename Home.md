@@ -34,7 +34,9 @@ AMP's significance is in the co-ordination and prioritizing of network-access an
 This should typically make the loading and rendering of the **current** page *better*, more orderly. It may even make it faster. But the big potential win is in prerendering. If the browser knows that some pages are lazy-loading then it could prerender several at once. Or a search-engine could prerender several pages in hidden iframes so they appear instantly when you use the offered quick-view feature. 
 
 Prerendering is also the big potential win for the preamp project, but in a slightly different way. 
-Pages within the same scope are assumed to have the same stylesheets so navigating between them can be implemented with AJAX and `history.pushState` - no new browsing-context required. (The navigation is similar to the way Turbolinks works.) This allows a significant number of pages to be speculatively prefetched and preprocessed (and prerendered when I work out how to make the AMP engine do that) without incurring the overhead of a new window. 
+Pages within the same scope are assumed to have the same stylesheets so navigating between them can be implemented with AJAX and `history.pushState` - no new browsing-context required. 
+(The navigation is similar to the way [Turbolinks](https://github.com/turbolinks/turbolinks) works.) 
+This allows a significant number of pages to be speculatively prefetched and preprocessed (and prerendered when I work out how to make the AMP engine do that) without incurring the overhead of a new window. 
 
 ## Demos
 
