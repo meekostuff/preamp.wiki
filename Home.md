@@ -24,6 +24,7 @@ On supported browsers with scripting enabled these demos will be rendered under 
 Otherwise they will be rendered as static-HTML.  
 In either case the embedded content - images and videos - should display.
 
+- [Unmodified Voice-of-America news site served via proxy](http://voanews.meekostuff.net/)
 - [Modified AMP promo page](http://playground.meekostuff.net/amp/preamp.ampproject.org/)
 - [Modified BBC news item](http://playground.meekostuff.net/amp/preamp.bbc.com/)
 
