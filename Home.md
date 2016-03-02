@@ -30,11 +30,11 @@ but this occasional advantage will be reversed when browsers prioritize resource
 
 Still, if your pages are only static HTML you probably aren't interested in AMP anyway. 
 
-AMP's significance is in the co-ordination and prioritizing of network-usage and embedding of script-driven resources. 
-This should typically make the loading and rendering of the **current** page *better*, more orderly. It may even make it faster. But the big potential win is in prerendering. The browser could prerender several pages at once if it knows they are lazy-loading. Or a search-engine could prerender several pages in hidden iframes so they appear instantly when you use the offered quick-view feature. 
+AMP's significance is in the co-ordination and prioritizing of network-access and embedding of script-driven resources. 
+This should typically make the loading and rendering of the **current** page *better*, more orderly. It may even make it faster. But the big potential win is in prerendering. If the browser knows that some pages are lazy-loading then it could prerender several at once. Or a search-engine could prerender several pages in hidden iframes so they appear instantly when you use the offered quick-view feature. 
 
 Prerendering is also the big potential win for the preamp project, but in a slightly different way. 
-Pages within the same scope are assumed to have the same stylesheets so navigating to them is implemented with AJAX and `history.pushState` - no new browsing-context required. This allows a significant number of pages to be speculatively prefetched and preprocessed (and prerendered when I work out how to make the AMP engine do that) without incurring the overhead of a new window. 
+Pages within the same scope are assumed to have the same stylesheets so navigating between them can be implemented with AJAX and `history.pushState` - no new browsing-context required. (The navigation is similar to the way Turbolinks works.) This allows a significant number of pages to be speculatively prefetched and preprocessed (and prerendered when I work out how to make the AMP engine do that) without incurring the overhead of a new window. 
 
 ## Demos
 
@@ -52,8 +52,8 @@ In either case the embedded content - images and videos - should display.
 
 - [Installation](https://github.com/meekostuff/preamp/#installation)
 - [Quick start](https://github.com/meekostuff/preamp/#quick-start)
-- [preAMP HTML](preAMP-HTML)
-- [Samples](Samples)
-- [Is AMP valid?](AMP-Validity)
-- [Is AMP fast?](AMP-Performance)  
-- [Defeating the preloader](Defeating-the-preloader)
+- [preAMP HTML](./preAMP-HTML)
+- [Samples](./Samples)
+- [Is AMP valid?](./AMP-Validity)
+- [Is AMP fast?](./AMP-Performance)  
+- [Defeating the preloader](./Defeating-the-preloader)
