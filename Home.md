@@ -14,9 +14,27 @@ into the equivalent AMP elements - `<amp-img>`, `<amp-video>`, etc -
 before the associated resources are downloaded. 
 
 This allows pages to be delivered as plain-old-semantic-HTML 
-which is rendered as-is when scripting is disabled or blocked or the AMP engine is unsupported by the browser. 
+which is rendered as-is when scripting is disabled or blocked 
+or if the AMP engine is unsupported by the browser. 
 
 **WARNING:** Converting the page to AMP-HTML in the browser doesn't mean it will have Google's seal of approval. 
+
+## Rationale
+
+One of the primary goals of AMP-HTML is to speed up the web. 
+Yet [testing](./AMP-Performance) indicates that AMP-HTML is is usually slower than the equivalent static HTML. 
+This is almost certainly due to the requirement to download AMP scripts before the page can be rendered. 
+
+On pages that use web-fonts AMP-HTML can conditionally offer a marginal improvement in some browsers, 
+but this occasional advantage will be reversed when browsers prioritize resources better (IE seems to do best in this regard). 
+
+Still, if your pages are only static HTML you probably aren't interested in AMP anyway. 
+
+AMP's significance is in the co-ordination and prioritizing of network-usage and embedding of script-driven resources. 
+This should typically make the loading and rendering of the **current** page *better*, more orderly. It may even make it faster. But the big potential win is in prerendering. The browser could prerender several pages at once if it knows they are lazy-loading. Or a search-engine could prerender several pages in hidden iframes so they appear instantly when you use the offered quick-view feature. 
+
+Prerendering is also the big potential win for the preamp project, but in a slightly different way. 
+Pages within the same scope are assumed to have the same stylesheets so navigating to them is implemented with AJAX and `history.pushState` - no new browsing-context required. This allows a significant number of pages to be speculatively prefetched and preprocessed (and prerendered when I work out how to make the AMP engine do that) without incurring the overhead of a new window. 
 
 ## Demos
 
@@ -25,6 +43,8 @@ Otherwise they will be rendered as static-HTML.
 In either case the embedded content - images and videos - should display.
 
 - [Unmodified Voice-of-America news site served via proxy](http://voanews.meekostuff.net/)
+    This site is a good demo of the speculative prerendering performed by preamp. 
+    <small>Actually this isn't a static-HTML site originally</small>
 - [Modified AMP promo page](http://playground.meekostuff.net/amp/preamp.ampproject.org/)
 - [Modified BBC news item](http://playground.meekostuff.net/amp/preamp.bbc.com/)
 
