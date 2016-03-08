@@ -11,7 +11,7 @@
 preAMP runs in the browser to translate HTML markup into AMP-HTML. 
 In particular, it converts HTML elements which represent embedded-content - `<img>`, `<video>`, etc - 
 into the equivalent AMP elements - `<amp-img>`, `<amp-video>`, etc - 
-before the associated resources are downloaded. 
+[before the associated resources are downloaded](./Defeating-the-preloader). 
 
 This allows pages to be delivered as plain-old-semantic-HTML 
 which is rendered as-is when scripting is disabled (or blocked 
