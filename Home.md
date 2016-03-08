@@ -14,8 +14,8 @@ into the equivalent AMP elements - `<amp-img>`, `<amp-video>`, etc -
 before the associated resources are downloaded. 
 
 This allows pages to be delivered as plain-old-semantic-HTML 
-which is rendered as-is when scripting is disabled or blocked 
-or if the AMP engine is unsupported by the browser. 
+which is rendered as-is when scripting is disabled (or blocked 
+or if the AMP engine is unsupported by the browser). 
 
 **WARNING:** Converting the page to AMP-HTML in the browser doesn't mean it will have Google's seal of approval. 
 
